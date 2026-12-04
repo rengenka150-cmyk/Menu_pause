@@ -2,6 +2,7 @@ package com.example.viewcam;
 
 import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
+import net.minecraft.client.Minecraft;
 
 public class ViewCamClient implements ClientModInitializer {
 
@@ -14,7 +15,7 @@ public class ViewCamClient implements ClientModInitializer {
 
     @Override
     public void onInitializeClient() {
-        ClientTickEvents.END_CLIENT_TICK.register(client -> {
+        ClientTickEvents.END_CLIENT_TICK.register((Minecraft client) -> {
             if (client.player == null) {
                 return;
             }
