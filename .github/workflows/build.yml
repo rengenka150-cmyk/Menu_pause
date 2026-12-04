@@ -2,8 +2,9 @@ name: Camera
 
 on:
   push:
-    branches: [ main, master ]
+    branches: [ main, master, '26.3' ]
   workflow_dispatch:
+
 
 jobs:
   build:
